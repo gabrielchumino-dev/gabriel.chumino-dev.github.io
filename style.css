@@ -1,0 +1,29 @@
+body {
+ margin: 0;
+}
+
+h1 {
+ position: absolute;
+ top: 50px;
+ left: 380px;
+
+}
+.cuarto {
+ position: relative;
+}
+
+.cuarto img {
+ display: block;
+ width: 100%;
+}
+
+#espada {
+ position: absolute;
+ top: 77%;
+ left: 28%;
+ width: 11%;
+ height: 17%;
+ background: transparent;
+ border: none;
+ cursor: pointer;
+}
